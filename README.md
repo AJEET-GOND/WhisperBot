@@ -10,6 +10,15 @@ Telegram bot for Whisper Message.
 
 ## Usage
 
+### Deploy to Render
+
+1. Fork this repository and create a new Blueprint in [Render](https://render.com/).
+2. Select your fork; Render will read `render.yaml` and create the Background Worker and PostgreSQL database.
+3. Enter `API_ID`, `API_HASH`, and `BOT_TOKEN` when prompted. Keep `ENVIRONMENT` and `DATABASE_URL` managed by the Blueprint.
+4. Deploy and check the worker logs for `Started Successfully!`.
+
+The Background Worker uses Render's paid Starter instance. The Blueprint creates a free PostgreSQL database for an initial deployment; free databases expire after 30 days, so upgrade it to a paid plan before then to retain your data.
+
 ### Deploy to Heroku
 
 [![Deploy](https://www.herokucdn.com/deploy/button.svg)](https://heroku.com/deploy?template=https://github.com/Ajsites2324/WhisperBot)
